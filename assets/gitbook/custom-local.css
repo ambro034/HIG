@@ -535,13 +535,11 @@
     margin-bottom: 6px;
 }
 
-/* Vertically align within-page TOC chevrons */
+/* Adjust vertical alignment of TOC chevrons */
 
 .book .book-summary ul.summary li.chapter ul li > a::before,
 .book .book-summary ul.summary li.chapter ul li > a > i,
 .book .book-summary ul.summary li.chapter ul li > a > .fa {
 
-    position: relative;
-    top: -3px;
-    vertical-align: middle;
+    translate: 0 -3px;
 }
