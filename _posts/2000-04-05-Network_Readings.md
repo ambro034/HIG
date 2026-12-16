@@ -1,5 +1,5 @@
 ---
-title: 1.C Networks
+title: 1.B Networks
 author: Graham Ambrose
 date: 2026-06-20
 category: Readings
