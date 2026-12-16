@@ -1,4 +1,3 @@
-
 ---
 title: 1 Foundational Complexity Readings
 author: Graham Ambrose
