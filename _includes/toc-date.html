@@ -1,119 +1,287 @@
+
 <div class="book-summary">
+
     <script type="text/javascript">
-        // Fixes the page links scroll problem on both desktop and mobile browsers
+
+        // Fixes the page links scroll problem on both
+        // desktop and mobile browsers
+
         function pageScrollToTop(element) {
-            // both mobile and non-mobile
             $('div.body-inner').animate({scrollTop: 0});
             $(element).parent().find('li>ul>li').removeClass('active');
-            return true;  // propagate
+            return true;
         }
-        // Fixes the anchor links scroll problem on mobile browsers
+
+        // Fixes the anchor links scroll problem
+        // on mobile browsers
+
         function mobilePageScrollToAnchor(element) {
             $(element).closest('li.chapter').find('ul>li').removeClass('active');
             $(element).parent().addClass('active');
+
             if ($(document).width() <= 1240) {
                 let target = $($(element).attr('href'));
+
                 if (target.length) {
                     $('div.body-inner').animate({
                         scrollTop: target.get(0).offsetTop,
                     });
                 }
             }
+
             return true;
         }
+
     </script>
 
-    <nav role="navigation">
+
+    <nav role="navigation" aria-label="Book navigation">
+
+        <!-- ==========================================
+             SEARCH
+             ========================================== -->
+
         <div id="book-search-input" role="search">
-            <input type="text" placeholder="Type to search" />
+            <input
+                type="text"
+                placeholder="Type to search"
+                aria-label="Search the Big Book"
+            />
         </div>
+
         <div id="book-search-input-link" role="search">
-            <a href="{{site.baseurl}}/assets/search.html">Click to Search</a>
+            <a href="{{site.baseurl}}/assets/search.html">
+                Click to Search
+            </a>
         </div>
+
+
         <ul class="summary">
-            {% if page.url == "/index.html" or page.url == "/" %}
-            <li class="chapter active" data-level="1.1" data-path="{{site.baseurl}}">
-            {% else %}
-            <li class="chapter" data-level="1.1" data-path="{{site.baseurl}}">
-            {% endif %}
-                <a href="{{site.baseurl}}/" onclick="pageScrollToTop(this)">
+
+            <!-- ======================================
+                 BOOK TITLE AND HOME PAGE
+                 ====================================== -->
+
+            <li
+                class="chapter nav-home{% if page.url == '/index.html' or page.url == '/' %} active{% endif %}"
+                data-level="1.1"
+                data-path="{{site.baseurl}}"
+            >
+
+                <a
+                    href="{{site.baseurl}}/"
+                    onclick="pageScrollToTop(this)"
+                    {% if page.url == "/index.html" or page.url == "/" %}
+                        aria-current="page"
+                    {% endif %}
+                >
                     {{ site.title | escape }}
                 </a>
+
                 {% if site.toc.enabled %}
                     {% if site.toc.enabled_index %}
-                        {% include toc.html html=content h_min=site.toc.h_min h_max=site.toc.h_max %}
+                        {% include toc.html
+                            html=content
+                            h_min=site.toc.h_min
+                            h_max=site.toc.h_max
+                        %}
                     {% endif %}
                 {% endif %}
+
             </li>
 
             <li class="divider"></li>
 
+
+            <!-- ======================================
+                 TABLE OF CONTENTS HEADING
+                 ====================================== -->
+
+            <li class="nav-toc-heading">
+                Table of Contents
+            </li>
+
+
+            <!-- ======================================
+                 DETERMINE COLLECTION ORDER
+                 ====================================== -->
+
             {% if site.ordered_collections %}
-                {% for label in site.ordered_collections %}
-                    {% assign collection = site.collections | where: "label", label | first %}
-                    <!-- <p>{{ collection.label }}</p> -->
-                    {% if collection.output %}
-                        {% if collection.label == "posts" %}
-                            {% assign reversed_posts = site[collection.label] | reverse %}
-                        {% else %}
-                            {% assign reversed_posts = site[collection.label] %}
-                        {% endif %}
-
-                        {% for post in reversed_posts %}
-                            {% if page.url == post.url %}
-                            <li class="chapter active" data-level="1.2" data-path="{{site.baseurl}}{{post.url}}">
-                            {% else %}
-                            <li class="chapter" data-level="1.1" data-path="{{site.baseurl}}{{post.url}}">
-                            {% endif %}
-                                <a href="{{site.baseurl}}{{post.url}}" onclick="pageScrollToTop(this)">
-                                    {{ post.title | escape }}
-                                </a>
-                                {% if site.toc.enabled %}
-                                    {% if page.url == post.url %}
-                                        {% include toc.html html=content h_min=site.toc.h_min h_max=site.toc.h_max %}
-                                    {% endif %}
-                                {% endif %}
-                            </li>
-                        {% endfor %}
-
-                        {% if reversed_posts.size > 0 %}
-                            <li class="divider"></li>
-                        {% endif %}
-                    {% endif %}
-                {% endfor %}
+                {% assign navigation_collections = site.ordered_collections %}
             {% else %}
-                {% for collection in site.collections %}
-                    <!-- <p>{{ collection.label }}</p> -->
-                    {% if collection.output %}
-                        {% if collection.label == "posts" %}
-                            {% assign reversed_posts = site[collection.label] | reverse %}
-                        {% else %}
-                            {% assign reversed_posts = site[collection.label] %}
-                        {% endif %}
-
-                        {% for post in reversed_posts %}
-                            {% if page.url == post.url %}
-                            <li class="chapter active" data-level="1.2" data-path="{{site.baseurl}}{{post.url}}">
-                            {% else %}
-                            <li class="chapter" data-level="1.1" data-path="{{site.baseurl}}{{post.url}}">
-                            {% endif %}
-                                <a href="{{site.baseurl}}{{post.url}}" onclick="pageScrollToTop(this)">
-                                    {{ post.title | escape }}
-                                </a>
-                                {% if site.toc.enabled %}
-                                    {% if page.url == post.url %}
-                                        {% include toc.html html=content h_min=site.toc.h_min h_max=site.toc.h_max %}
-                                    {% endif %}
-                                {% endif %}
-                            </li>
-                        {% endfor %}
-
-                        {% if reversed_posts.size > 0 %}
-                            <li class="divider"></li>
-                        {% endif %}
-                    {% endif %}
-                {% endfor %}
+                {% assign navigation_collections = site.collections | map: "label" %}
             {% endif %}
+
+            {% assign first_primary_chapter = true %}
+
+
+            <!-- ======================================
+                 GENERATE NAVIGATION ENTRIES
+                 ====================================== -->
+
+            {% for label in navigation_collections %}
+
+                {% assign collection = site.collections
+                    | where: "label", label
+                    | first
+                %}
+
+                {% if collection.output %}
+
+                    {% if collection.label == "posts" %}
+
+                        {% assign reversed_posts =
+                            site[collection.label] | reverse
+                        %}
+
+                    {% else %}
+
+                        {% assign reversed_posts =
+                            site[collection.label]
+                        %}
+
+                    {% endif %}
+
+
+                    {% for post in reversed_posts %}
+
+
+                        <!-- ==========================
+                             IDENTIFY NAVIGATION LEVEL
+                             ========================== -->
+
+                        {% assign clean_title = post.title | strip %}
+
+                        {% assign title_prefix = clean_title
+                            | split: " "
+                            | first
+                        %}
+
+                        {% assign last_character = title_prefix
+                            | slice: -1, 1
+                        %}
+
+                        {% if last_character == "." %}
+
+                            {% assign prefix_length =
+                                title_prefix.size | minus: 1
+                            %}
+
+                            {% assign title_prefix =
+                                title_prefix | slice: 0, prefix_length
+                            %}
+
+                        {% endif %}
+
+                        {% assign prefix_parts =
+                            title_prefix | split: "."
+                        %}
+
+                        {% assign nav_level = prefix_parts.size %}
+
+                        {% assign first_character =
+                            title_prefix | slice: 0, 1
+                        %}
+
+                        {% assign digits = "0123456789" %}
+
+                        {% assign nav_class = "nav-unnumbered" %}
+                        {% assign nav_first_class = "" %}
+
+
+                        {% if digits contains first_character %}
+
+                            {% case nav_level %}
+
+                                {% when 1 %}
+                                    {% assign nav_class = "nav-level-1" %}
+
+                                {% when 2 %}
+                                    {% assign nav_class = "nav-level-2" %}
+
+                                {% when 3 %}
+                                    {% assign nav_class = "nav-level-3" %}
+
+                                {% else %}
+                                    {% assign nav_class = "nav-level-4" %}
+
+                            {% endcase %}
+
+
+                            {% if nav_level == 1 %}
+
+                                {% if first_primary_chapter %}
+
+                                    {% assign nav_first_class = "nav-first" %}
+                                    {% assign first_primary_chapter = false %}
+
+                                {% endif %}
+
+                            {% endif %}
+
+                        {% endif %}
+
+
+                        <!-- ==========================
+                             RENDER NAVIGATION ENTRY
+                             ========================== -->
+
+                        <li
+                            class="chapter {{ nav_class }} {{ nav_first_class }}{% if page.url == post.url %} active{% endif %}"
+                            data-level="{% if page.url == post.url %}1.2{% else %}1.1{% endif %}"
+                            data-path="{{site.baseurl}}{{post.url}}"
+                            data-nav-level="{{ nav_level }}"
+                            data-nav-prefix="{{ title_prefix | escape }}"
+                        >
+
+                            <a
+                                href="{{site.baseurl}}{{post.url}}"
+                                onclick="pageScrollToTop(this)"
+                                {% if page.url == post.url %}
+                                    aria-current="page"
+                                {% endif %}
+                            >
+
+                                {{ post.title | escape }}
+
+                            </a>
+
+
+                            <!-- ======================
+                                 WITHIN-PAGE CONTENTS
+                                 ====================== -->
+
+                            {% if site.toc.enabled %}
+
+                                {% if page.url == post.url %}
+
+                                    {% include toc.html
+                                        html=content
+                                        h_min=site.toc.h_min
+                                        h_max=site.toc.h_max
+                                    %}
+
+                                {% endif %}
+
+                            {% endif %}
+
+                        </li>
+
+                    {% endfor %}
+
+
+                    {% if reversed_posts.size > 0 %}
+
+                        <li class="divider"></li>
+
+                    {% endif %}
+
+                {% endif %}
+
+            {% endfor %}
+
         </ul>
+
     </nav>
+
 </div>
