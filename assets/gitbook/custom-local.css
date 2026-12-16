@@ -3,3 +3,35 @@
  * Its purpose is for users of the theme to be able to add css rules from a blank file
  *   these get simply added to the ones already active in the layout.
  */
+
+ /* Force navigation text wrapping and hanging indentation */
+
+.book .book-summary ul.summary li > a,
+.book .book-summary ul.summary li > span {
+    display: block !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+    height: auto !important;
+    max-height: none !important;
+
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+    padding-left: 45px !important;
+    padding-right: 15px !important;
+
+    text-indent: -30px !important;
+}
+
+/* Allow navigation list items to expand vertically */
+
+.book .book-summary ul.summary li {
+    height: auto !important;
+    max-height: none !important;
+    white-space: normal !important;
+}
