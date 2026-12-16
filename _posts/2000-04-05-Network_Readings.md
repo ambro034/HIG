@@ -19,16 +19,30 @@ tag:
 > <div style="text-align: right"><i> submitted by YOU! </i></div>
 
 
-Networks provide a relational perspective for understanding public administration, management, public policy, and governance. Rather than examining actors and institutions in isolation, network perspectives emphasize the relationships through which actors exchange resources, exercise influence, coordinate activities, and produce collective outcomes.
+Networks provide a relational perspective for understanding public administration, management, public policy, and governance. Rather than examining actors and institutions in isolation, network perspectives emphasize the relationships through which actors exchange resources, exercise influence, coordinate activities, and produce individual and collective outcomes.
 
-Network scholarship encompasses two complementary theoretical orientations:
+Network scholarship can be organized around three complementary theoretical orientations:
 
-- **Purpose Oriented Networks (PONs):** Networks conceptualized as collective arrangements through which actors pursue shared or negotiated objectives.
-- **System Oriented Networks (SONs):** Networks conceptualized as systems of interdependent actors and relationships through which governance and policy processes occur, without necessarily assuming a shared collective objective.
+- **Actor Oriented Networks (AONs):** Networks conceptualized as relational environments within which individual or organizational actors pursue objectives, access resources, exercise influence, and develop capacities.
+- **Purpose Oriented Networks (PONs):** Networks conceptualized as collective endeavors through which relatively autonomous and interdependent actors pursue shared or negotiated objectives.
+- **System Oriented Networks (SONs):** Networks conceptualized as relational systems through which governance, policymaking, and other collective processes occur, without necessarily assuming a shared collective objective.
 
-These orientations are not mutually exclusive. Purpose oriented networks may be embedded within broader system oriented networks, and system oriented networks may contain multiple overlapping collective endeavors.
 
-The readings on this page address theoretical and conceptual foundations relevant to both orientations. More specialized readings are provided in the Purpose Oriented Networks and System Oriented Networks subsections.
+These orientations represent complementary ways of conceptualizing networks rather than mutually exclusive empirical categories. A single actor, agency, or organization may participate in multiple purpose oriented networks while remaining embedded within a broader system oriented network.
+
+The orientations differ primarily in their theoretical objects of explanation: the actor, the collective endeavor, or the relational system.
+
+Several theoretical dimensions cut across these orientations, including:
+
+- Network structure and topology.
+- Agency, power, and influence.
+- Institutional arrangements and embeddedness.
+- Network formation, evolution, and dissolution.
+- Relational characteristics and mechanisms.
+- Information, resource, and knowledge flows.
+- Individual, collective, and system-level outcomes.
+
+The readings on this page establish theoretical and conceptual foundations relevant to all three orientations. More specialized readings are provided in the respective subsections.
 
 
 ## Core Resources
@@ -43,6 +57,18 @@ The readings on this page address theoretical and conceptual foundations relevan
 > <i>Christopher Koliba, Jack W. Meek, and Asim Zia (2010)</i>
 >
 > This book develops an interdisciplinary framework for understanding governance networks within public administration and public policy. The authors examine how actors, institutions, resources, accountability relationships, and patterns of interaction constitute governance systems. Drawing on network theory and complexity science, the book connects relational structures to public management, policy implementation, institutional arrangements, and democratic accountability.
+>
+> <div style="text-align: right"><i> UNVERIFIED </i></div>
+
+
+>
+> ##### 📖 Networks in the Public Sector: A Multilevel Framework and Systematic Review
+>
+> **Link:** [https://doi.org/10.1017/9781009104241](https://doi.org/10.1017/9781009104241)
+>
+> <i>Michael D. Siciliano, Weijie Wang, Qian Hu, Alejandra Medina, and David Krackhardt (2022)</i>
+>
+> Published by Cambridge University Press, this work develops a multilevel framework for understanding network formation, structure, and outcomes within public administration, management, and policy. The authors distinguish theoretical mechanisms operating within and across analytical levels and use the framework to systematically examine the public-sector network literature. The work provides a foundation for integrating actor-level, collective-level, and system-level perspectives.
 >
 > <div style="text-align: right"><i> UNVERIFIED </i></div>
 
@@ -92,7 +118,7 @@ The readings on this page address theoretical and conceptual foundations relevan
 >
 > <i>Kimberley R. Isett, Ines A. Mergel, Kelly LeRoux, Pamela A. Mischen, and R. Karl Rethemeyer (2011)</i>
 >
-> Published in the Journal of Public Administration Research and Theory, this article examines the development of network scholarship within public administration. The authors distinguish among different forms of public-sector networks and identify theoretical and methodological challenges facing network researchers. The article provides a disciplinary synthesis and a research agenda for improving conceptual clarity and theoretical development.
+> Published in the Journal of Public Administration Research and Theory, this article examines the development of network scholarship within public administration. The authors distinguish different forms of public-sector networks and identify theoretical and methodological challenges facing network researchers. The article provides a disciplinary synthesis and a research agenda for improving conceptual clarity and theoretical development.
 >
 > <div style="text-align: right"><i> UNVERIFIED </i></div>
 
@@ -104,7 +130,7 @@ The readings on this page address theoretical and conceptual foundations relevan
 >
 > <i>Stephen P. Borgatti and Daniel S. Halgin (2011)</i>
 >
-> Published in Organization Science, this article examines what constitutes a network theory and how relational structures can explain organizational and social phenomena. The authors distinguish between theories explaining network formation and theories explaining the consequences of networks. The article provides an important conceptual foundation for distinguishing network theory from the descriptive and methodological application of network analysis.
+> Published in Organization Science, this article examines what constitutes a network theory and how relational structures can explain organizational and social phenomena. The authors distinguish theories explaining networks from theories explaining outcomes through networks. The article provides an important conceptual foundation for distinguishing network theory from the descriptive and methodological application of network analysis.
 >
 > <div style="text-align: right"><i> UNVERIFIED </i></div>
 
@@ -133,6 +159,30 @@ The readings on this page address theoretical and conceptual foundations relevan
 > <div style="text-align: right"><i> UNVERIFIED </i></div>
 
 
+>
+> ##### 📄 Mechanisms of Network Formation in the Public Sector: A Systematic Review of the Literature
+>
+> **Link:** [https://doi.org/10.1093/ppmgov/gvaa017](https://doi.org/10.1093/ppmgov/gvaa017)
+>
+> <i>Michael D. Siciliano, Weijie Wang, and Alejandra Medina (2021)</i>
+>
+> Published in Perspectives on Public Management and Governance, this article systematically reviews theoretical explanations of public-sector network formation. The authors identify fifteen categories of theoretical mechanisms used to explain collaboration and relationship formation. The review examines limitations in existing theoretical specifications and empirical applications, providing a foundation for understanding how networks emerge across actor, collective, and system levels.
+>
+> <div style="text-align: right"><i> UNVERIFIED </i></div>
+
+
+>
+> ##### 📄 Network Effects Research: A Systematic Review of Theoretical Mechanisms and Measures
+>
+> **Link:** [https://doi.org/10.1177/02750740221118825](https://doi.org/10.1177/02750740221118825)
+>
+> <i>Alejandra Medina, Michael D. Siciliano, Weijie Wang, and Qian Hu (2022)</i>
+>
+> Published in the American Review of Public Administration, this article systematically examines the theoretical mechanisms connecting network structures to outcomes. The authors investigate how public administration and policy scholars employ social theories and network measures to explain network effects. The article identifies challenges associated with distinguishing theoretical mechanisms from structural measures and provides foundations for more explicit explanations of network outcomes.
+>
+> <div style="text-align: right"><i> UNVERIFIED </i></div>
+
+
 ### 📑 Book Chapters
 
 >
@@ -155,46 +205,10 @@ The readings on this page address theoretical and conceptual foundations relevan
 
 ## Broader Resources
 
-The following readings provide supplementary theoretical foundations from sociology and political science. Their relevance concerns the relational organization of collective action, political institutions, resource dependencies, and governance.
+The following readings provide supplementary theoretical and philosophical foundations for relational approaches to understanding social organization, institutions, and governance.
 
 
 ### 📄 Articles
-
->
-> ##### 📄 The Strength of Weak Ties
->
-> **Link:** [https://doi.org/10.1086/225469](https://doi.org/10.1086/225469)
->
-> <i>Mark S. Granovetter (1973)</i>
->
-> Published in the American Journal of Sociology, this article develops a theoretical explanation of how interpersonal relationships connect otherwise separated social groups. Granovetter examines how weak relationships facilitate information transmission and connect local interactions to broader social structures. The theory provides a foundation for understanding information diffusion, community organization, and cross-boundary coordination.
->
-> <div style="text-align: right"><i> UNVERIFIED </i></div>
-
-
->
-> ##### 📄 Economic Action and Social Structure: The Problem of Embeddedness
->
-> **Link:** [https://doi.org/10.1086/228311](https://doi.org/10.1086/228311)
->
-> <i>Mark Granovetter (1985)</i>
->
-> Published in the American Journal of Sociology, this article develops the concept of embeddedness to explain how economic action is situated within ongoing social relationships. Granovetter challenges explanations that treat actors as socially isolated or entirely determined by social structures. The article provides a theoretical foundation for understanding trust, relational interdependence, informal institutions, and the social organization of exchange.
->
-> <div style="text-align: right"><i> UNVERIFIED </i></div>
-
-
->
-> ##### 📄 Social Capital in the Creation of Human Capital
->
-> **Link:** [https://doi.org/10.1086/228943](https://doi.org/10.1086/228943)
->
-> <i>James S. Coleman (1988)</i>
->
-> Published in the American Journal of Sociology, this article conceptualizes social capital as resources associated with social relationships and structures. Coleman examines how obligations, information channels, social norms, and network closure influence actors' capacities to pursue individual and collective objectives. The article provides theoretical foundations for understanding cooperation, collective action, and informal coordination.
->
-> <div style="text-align: right"><i> UNVERIFIED </i></div>
-
 
 >
 > ##### 📄 Manifesto for a Relational Sociology
