@@ -22,8 +22,7 @@ toc:
   h_max:   3
 
 # customize the link favicon in header, will be {{site.baseurl}}/{{site.favicon_path}}
-favicon_path:     /assets/Big_Book_Icon_v2.ico
-
+favicon_path: assets/gitbook/images/Big_Book_Image_v4.png
 # markdown render engine.
 markdown:         kramdown
 kramdown:
