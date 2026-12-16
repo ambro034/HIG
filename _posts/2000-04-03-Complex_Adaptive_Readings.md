@@ -1,4 +1,3 @@
-
 ---
 title: 1.A Complex Adaptive Systems Readings
 author: Graham Ambrose
