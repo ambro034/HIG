@@ -461,5 +461,76 @@
 
 
 /* ==========================================================
-   END CUSTOM NAVIGATION STYLING
+   ADDITIONAL NAVIGATION TEMPLATE STYLING
    ========================================================== */
+
+
+/* Book title */
+
+.book .book-summary ul.summary li.nav-home > a {
+
+    font-size: 15px !important;
+    font-weight: 600 !important;
+
+    padding: 12px 15px !important;
+
+    text-indent: 0 !important;
+    line-height: 1.4 !important;
+}
+
+
+/* Table of contents label */
+
+.book .book-summary ul.summary li.nav-toc-heading {
+
+    font-size: 11px !important;
+    font-weight: 600 !important;
+
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+
+    color: var(--nav-muted);
+
+    padding: 15px 15px 8px 15px !important;
+
+    cursor: default;
+}
+
+
+/* Unnumbered navigation pages */
+
+.book .book-summary ul.summary li.nav-unnumbered > a {
+
+    font-weight: 400 !important;
+
+    padding-left: 15px !important;
+
+    text-indent: 0 !important;
+}
+
+
+/* Within-page table of contents */
+
+.book .book-summary ul.summary li.chapter ul li > a {
+
+    font-size: 12px !important;
+    font-weight: 400 !important;
+
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+
+    padding-left: 20px !important;
+
+    text-indent: 0 !important;
+
+    box-shadow: none;
+}
+
+
+/* Keep within-page contents visually subordinate */
+
+.book .book-summary ul.summary li.chapter ul {
+
+    margin-top: 4px;
+    margin-bottom: 6px;
+}
