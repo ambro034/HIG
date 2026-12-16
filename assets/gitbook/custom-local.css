@@ -513,7 +513,7 @@
 
 .book .book-summary ul.summary li.chapter ul li > a {
 
-    font-size: 12px !important;
+    font-size: 14px !important;
     font-weight: 400 !important;
 
     padding-top: 4px !important;
@@ -535,3 +535,13 @@
     margin-bottom: 6px;
 }
 
+/* Vertically align within-page TOC chevrons */
+
+.book .book-summary ul.summary li.chapter ul li > a::before,
+.book .book-summary ul.summary li.chapter ul li > a > i,
+.book .book-summary ul.summary li.chapter ul li > a > .fa {
+
+    position: relative;
+    top: -3px;
+    vertical-align: middle;
+}
