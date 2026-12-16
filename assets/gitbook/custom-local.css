@@ -1,37 +1,465 @@
-/* This file is kept intentionally blank inside the jekyll-github-theme
- * It gets imported at the end of custom.css
- * Its purpose is for users of the theme to be able to add css rules from a blank file
- *   these get simply added to the ones already active in the layout.
- */
 
- /* Force navigation text wrapping and hanging indentation */
+/* ==========================================================
+   BIG BOOK OF COMPLEX GOVERNANCE
+   Custom Navigation Styling
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   1. Navigation design variables
+   ---------------------------------------------------------- */
+
+.book {
+    --nav-width: 290px;
+    --nav-font-size: 14px;
+    --nav-line-height: 1.4;
+    --nav-hanging-indent: 30px;
+    --nav-base-padding: 15px;
+    --nav-level-indent: 10px;
+
+    --nav-accent: #337ab5;
+    --nav-active-bg: rgba(51, 122, 181, 0.10);
+    --nav-hover-bg: rgba(128, 128, 128, 0.08);
+    --nav-divider: rgba(128, 128, 128, 0.18);
+    --nav-muted: #777777;
+    --nav-scrollbar: rgba(128, 128, 128, 0.30);
+}
+
+
+/* ----------------------------------------------------------
+   2. Theme-specific colors
+   ---------------------------------------------------------- */
+
+/* Sepia theme */
+
+.book.color-theme-1 {
+    --nav-accent: #927344;
+    --nav-active-bg: rgba(146, 115, 68, 0.12);
+    --nav-hover-bg: rgba(146, 115, 68, 0.08);
+    --nav-divider: rgba(146, 115, 68, 0.20);
+    --nav-muted: #8c795d;
+}
+
+/* Dark theme */
+
+.book.color-theme-2 {
+    --nav-accent: #80b6e0;
+    --nav-active-bg: rgba(128, 182, 224, 0.12);
+    --nav-hover-bg: rgba(255, 255, 255, 0.06);
+    --nav-divider: rgba(255, 255, 255, 0.10);
+    --nav-muted: #a0a5b0;
+    --nav-scrollbar: rgba(255, 255, 255, 0.20);
+}
+
+
+/* ----------------------------------------------------------
+   3. Sidebar width and positioning
+   ---------------------------------------------------------- */
+
+@media screen and (min-width: 800px) {
+
+    .book .book-summary {
+        width: var(--nav-width) !important;
+        left: calc(0px - var(--nav-width));
+    }
+
+    .book.with-summary .book-summary {
+        left: 0;
+    }
+
+    .book.with-summary .book-body {
+        left: var(--nav-width);
+    }
+
+    .book.with-summary .book-body .book-header {
+        width: calc(100% - var(--nav-width));
+    }
+}
+
+
+/* ----------------------------------------------------------
+   4. General navigation styling
+   ---------------------------------------------------------- */
 
 .book .book-summary ul.summary li > a,
 .book .book-summary ul.summary li > span {
+
     display: block !important;
+
+    /* Allow long titles to wrap */
+
     white-space: normal !important;
     overflow: visible !important;
     text-overflow: clip !important;
     overflow-wrap: break-word !important;
     word-break: normal !important;
+
     height: auto !important;
     max-height: none !important;
 
-    font-size: 16px !important;
-    line-height: 1.4 !important;
+    /* Typography */
+
+    font-size: var(--nav-font-size) !important;
+    line-height: var(--nav-line-height) !important;
+    font-weight: 400;
+
+    /* Vertical and horizontal spacing */
 
     padding-top: 5px !important;
     padding-bottom: 5px !important;
-    padding-left: 45px !important;
     padding-right: 15px !important;
 
-    text-indent: -30px !important;
+    /* Hanging indentation */
+
+    padding-left: calc(
+        var(--nav-base-padding) +
+        var(--nav-hanging-indent)
+    ) !important;
+
+    text-indent: calc(
+        0px - var(--nav-hanging-indent)
+    ) !important;
+
+    /* Smooth hover transitions */
+
+    transition:
+        background-color 0.15s ease,
+        color 0.15s ease;
 }
 
-/* Allow navigation list items to expand vertically */
+
+/* Allow navigation entries to expand vertically */
 
 .book .book-summary ul.summary li {
     height: auto !important;
     max-height: none !important;
     white-space: normal !important;
 }
+
+
+/* ----------------------------------------------------------
+   5. Hierarchical navigation styling
+
+   Requires nav-level-1, nav-level-2, and nav-level-3
+   classes in the navigation HTML.
+   ---------------------------------------------------------- */
+
+
+/* Level 1: Primary chapters */
+
+.book .book-summary ul.summary li.nav-level-1 > a {
+
+    font-weight: 600 !important;
+
+    padding-top: 10px !important;
+    padding-bottom: 8px !important;
+
+    padding-left: calc(
+        var(--nav-base-padding) +
+        var(--nav-hanging-indent)
+    ) !important;
+}
+
+
+/* Level 2: Secondary sections */
+
+.book .book-summary ul.summary li.nav-level-2 > a {
+
+    font-weight: 500 !important;
+
+    padding-left: calc(
+        var(--nav-base-padding) +
+        var(--nav-hanging-indent) +
+        var(--nav-level-indent)
+    ) !important;
+}
+
+
+/* Level 3: Tertiary subsections */
+
+.book .book-summary ul.summary li.nav-level-3 > a {
+
+    font-weight: 400 !important;
+
+    padding-left: calc(
+        var(--nav-base-padding) +
+        var(--nav-hanging-indent) +
+        var(--nav-level-indent) * 2
+    ) !important;
+}
+
+
+/* Level 4: Additional subsections, if needed */
+
+.book .book-summary ul.summary li.nav-level-4 > a {
+
+    font-weight: 400 !important;
+
+    padding-left: calc(
+        var(--nav-base-padding) +
+        var(--nav-hanging-indent) +
+        var(--nav-level-indent) * 3
+    ) !important;
+}
+
+
+/* ----------------------------------------------------------
+   6. Primary chapter dividers
+   ---------------------------------------------------------- */
+
+.book .book-summary ul.summary li.nav-level-1 {
+    border-top: 1px solid var(--nav-divider);
+    margin-top: 8px;
+    padding-top: 4px;
+}
+
+
+/* Remove divider from first primary chapter */
+
+.book .book-summary ul.summary li.nav-level-1.nav-first {
+    border-top: none;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+
+/* ----------------------------------------------------------
+   7. Active page highlighting
+   ---------------------------------------------------------- */
+
+.book .book-summary ul.summary li.active > a,
+.book .book-summary ul.summary li > a[aria-current="page"] {
+
+    background-color: var(--nav-active-bg) !important;
+    color: var(--nav-accent) !important;
+
+    font-weight: 600 !important;
+
+    /* Vertical accent line */
+
+    box-shadow: inset 3px 0 0 var(--nav-accent);
+
+    text-decoration: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   8. Hover effects
+   ---------------------------------------------------------- */
+
+.book .book-summary ul.summary li > a:hover {
+
+    background-color: var(--nav-hover-bg);
+
+    text-decoration: none !important;
+}
+
+
+/* Preserve active page highlighting when hovering */
+
+.book .book-summary ul.summary li.active > a:hover,
+.book .book-summary ul.summary li > a[aria-current="page"]:hover {
+
+    background-color: var(--nav-active-bg) !important;
+}
+
+
+/* ----------------------------------------------------------
+   9. Keyboard accessibility
+   ---------------------------------------------------------- */
+
+.book .book-summary ul.summary li > a:focus-visible,
+.book .book-summary .nav-toggle:focus-visible {
+
+    outline: 2px solid var(--nav-accent);
+    outline-offset: -2px;
+}
+
+
+/* ----------------------------------------------------------
+   10. Sidebar scrollbar
+   ---------------------------------------------------------- */
+
+.book .book-summary {
+
+    scrollbar-width: thin;
+
+    scrollbar-color:
+        var(--nav-scrollbar)
+        transparent;
+}
+
+.book .book-summary::-webkit-scrollbar {
+    width: 5px;
+}
+
+.book .book-summary::-webkit-scrollbar-thumb {
+
+    background-color: var(--nav-scrollbar);
+
+    border-radius: 5px;
+}
+
+.book .book-summary::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+/* ----------------------------------------------------------
+   11. Table of contents heading
+
+   Requires a nav-toc-heading element in the HTML.
+   ---------------------------------------------------------- */
+
+.book .book-summary .nav-toc-heading {
+
+    font-size: 11px !important;
+    font-weight: 600 !important;
+
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+
+    color: var(--nav-muted);
+
+    padding: 18px 15px 10px 15px !important;
+
+    text-indent: 0 !important;
+    cursor: default;
+}
+
+
+/* ----------------------------------------------------------
+   12. Collapsible navigation sections
+
+   Requires nested navigation groups and toggle buttons.
+   ---------------------------------------------------------- */
+
+.book .book-summary .nav-parent {
+
+    position: relative;
+}
+
+
+/* Expand/collapse button */
+
+.book .book-summary .nav-toggle {
+
+    position: absolute;
+
+    top: 5px;
+    left: 5px;
+
+    width: 20px;
+    min-height: 24px;
+
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    color: var(--nav-muted);
+
+    font-size: 12px;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition:
+        color 0.15s ease,
+        background-color 0.15s ease;
+}
+
+
+/* Reserve space for expansion controls */
+
+.book .book-summary li.nav-parent > a {
+
+    padding-right: 15px !important;
+    margin-left: 20px;
+}
+
+
+/* Expansion button hover */
+
+.book .book-summary .nav-toggle:hover {
+
+    color: var(--nav-accent);
+
+    background-color: var(--nav-hover-bg);
+
+    border-radius: 3px;
+}
+
+
+/* Collapsed section indicator */
+
+.book .book-summary .nav-toggle::before {
+    content: "\25B8";
+}
+
+
+/* Expanded section indicator */
+
+.book .book-summary
+.nav-toggle[aria-expanded="true"]::before {
+
+    content: "\25BE";
+}
+
+
+/* Hide collapsed navigation groups */
+
+.book .book-summary .nav-children[hidden] {
+
+    display: none !important;
+}
+
+
+/* Remove default nested list indentation.
+   Hierarchical spacing is controlled above. */
+
+.book .book-summary ul.nav-children {
+
+    list-style: none;
+
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+
+
+/* ----------------------------------------------------------
+   13. Search input styling
+   ---------------------------------------------------------- */
+
+.book .book-summary #book-search-input {
+
+    padding: 10px 12px;
+
+    border-bottom: 1px solid var(--nav-divider);
+}
+
+.book .book-summary #book-search-input input {
+
+    font-size: 13px;
+
+    border-radius: 4px;
+}
+
+
+/* ----------------------------------------------------------
+   14. Reduced motion accessibility
+   ---------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .book .book-summary ul.summary li > a,
+    .book .book-summary .nav-toggle {
+
+        transition: none !important;
+    }
+}
+
+
+/* ==========================================================
+   END CUSTOM NAVIGATION STYLING
+   ========================================================== */
