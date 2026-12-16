@@ -1,5 +1,46 @@
+
 ---
 ---
+
+/* Custom navigation styling */
+
+.book .book-summary ul.summary li a,
+.book .book-summary ul.summary li span {
+    white-space: normal !important;
+    overflow-wrap: break-word;
+    word-break: normal;
+    text-overflow: unset;
+    overflow: visible;
+    height: auto;
+    line-height: 1.4;
+    font-size: 14px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+
+    /* Hanging indent for wrapped navigation titles */
+    padding-left: 45px;
+    text-indent: -30px;
+}
+
+/* Custom desktop sidebar width */
+
+@media screen and (min-width: 800px) {
+    .book .book-summary {
+        width: 290px;
+        left: -290px;
+    }
+
+    .book.with-summary .book-summary {
+        left: 0;
+    }
+
+    .book.with-summary .book-body {
+        left: 290px;
+    }
+}
+
+
+/* Book body and header */
 
 .book-body {
     overflow-y: scroll;
@@ -15,6 +56,12 @@
     width: calc(100% - 300px);
 }
 
+@media screen and (min-width: 800px) {
+    .book.with-summary .book-body .book-header {
+        width: calc(100% - 290px);
+    }
+}
+
 .book-body .body-inner {
     /* position: absolute; */
     margin-top: 50px;
@@ -25,7 +72,7 @@
     .book-body .body-inner {
         position: absolute;
         margin-top: 50px;
-        min-height: calc(100% - 50px)
+        min-height: calc(100% - 50px);
     }
 }
 
@@ -69,7 +116,15 @@
     right: calc((100% - 300px - min(100% - 300px, {{ site.page_width | default: '800px' }})) / 2 + 25px);
 }
 
-/* scrollbar */
+@media screen and (min-width: 800px) {
+    .back-to-top {
+        right: calc((100% - 290px - min(100% - 290px, {{ site.page_width | default: '800px' }})) / 2 + 25px);
+    }
+}
+
+
+/* Scrollbar */
+
 ::-webkit-scrollbar {
     width: 5px;
     height: 5px;
@@ -91,6 +146,7 @@
     background-color: rgba(125, 125, 125, 0.2);
     -webkit-border-radius: 6px;
 }
+
 
 /* Style for search page on mobile screens */
 
@@ -119,6 +175,7 @@
 #book-search-input {
     display: block;
 }
+
 #book-search-input-link {
     display: none;
 }
@@ -127,6 +184,7 @@
     #book-search-input {
         display: none;
     }
+
     #book-search-input-link {
         display: block;
     }
@@ -160,15 +218,18 @@
 .book.font-family-0 {
     font-family: Georgia, serif;
 }
+
 .book.font-family-1 {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
+
 
 /* Render wide tables */
 
 .table-wrapper {
     overflow-x: scroll;
 }
+
 
 /* Tips, warnings, and dangers */
 
@@ -241,10 +302,16 @@
     margin-bottom: 0px;
 }
 
+
+/* Mermaid diagrams */
+
 pre:has(code.language-mermaid[data-processed="true"]) {
     background-color: #ffffff;
     text-align: center;
 }
+
+
+/* Root variables */
 
 :root {
     --c-tip: #42b983;
@@ -260,17 +327,4 @@ pre:has(code.language-mermaid[data-processed="true"]) {
     --c-danger-text: #600;
     --c-danger-title: #c00;
     --font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
-}
-
-
-
-.book .book-summary ul.summary li a,
-.book .book-summary ul.summary li span {
-    white-space: normal !important;
-    overflow-wrap: break-word;
-    word-break: normal;
-    text-overflow: unset;
-    overflow: visible;
-    height: auto;
-    line-height: 1.4;
 }
