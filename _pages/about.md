@@ -6,15 +6,16 @@ category: Jekyll
 layout: post 
 permalink: about/
 ---
-## About the Editors
 
-### Graham Ambrose
+## About the Companion Editors
 
-**Assistant Professor of Public Administration**  
-School of Public and International Affairs  
-North Carolina State University
+### Julia Wittner
 
-Graham Ambrose's research examines complex and collaborative governance, policy processes, institutional design, and the conceptualization and evaluation of governance arrangements.
+**Center Coordinator, Center for Policy Design and Governance**  
+Maxwell School of Citizenship and Public Affairs  
+Syracuse University
+
+Julia Wittner coordinates research initiatives, strategic communications, and professional development programming. Her work focuses on fostering institutional partnerships, facilitating engagement between scholars and practitioners, and making policy and governance research accessible to broader audiences.
 
 ### Saba Siddiki
 
