@@ -148,7 +148,7 @@ We also thank the broader community of scholars, educators, and practitioners wh
 ---
 
 *Handbook on Inclusive Governance — Online Companion*  
-Edited by Saba Siddiki and Graham Ambrose, 2026.
+Edited by Julia Wittner, Saba Siddiki and Graham Ambrose, 2027.
 
 [Publisher](https://www.e-elgar.com/shop/usd/handbook-on-inclusive-governance-9781035340118.html) | [GitHub Repository](https://github.com/ambro034/HIG)
 
