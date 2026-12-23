@@ -1,17 +1,13 @@
 ---
 layout: home
-title: Handbook on Inclusive Governance
+title: Handbook on Inclusive Governance — Online Companion 
 hide_title: true
 permalink: /
 ---
 
-# Handbook on Inclusive Governance
+# Handbook on Inclusive Governance — Online Companion  
 
-## Online Companion
-
-**Edited by Saba Siddiki and Graham Ambrose**
-
-Edward Elgar Publishing, 2026
+**Edited by Julia Wittner, Saba Siddiki and Graham Ambrose**
 
 [![Handbook on Inclusive Governance]({{ '/assets/Handbook_Cover.png' | relative_url }})](https://www.e-elgar.com/shop/usd/handbook-on-inclusive-governance-9781035340118.html){: style="float: right; width: 250px; margin: 0 0 20px 25px;"}
 
