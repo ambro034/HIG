@@ -109,14 +109,6 @@ When using supplementary materials from this website, please cite the relevant r
 
 The availability of supplementary materials on this website does not alter the copyright or permissions associated with the published handbook. Individual resources may be subject to separate terms of use.
 
-%## Updates and Feedback
-%
-%Inclusive governance is an evolving area of scholarship and practice. This online companion is intended to provide a space for continued engagement with the topics and questions raised throughout the handbook.
-%
-%We welcome feedback regarding the supplementary materials, including suggestions for clarification, corrections, and additional resources.
-%
-%Feedback can be submitted through the [GitHub repository](https://github.com/ambro034/HIG).
-
 ## About the Editors
 
 ### Saba Siddiki
