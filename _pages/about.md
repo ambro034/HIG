@@ -6,19 +6,33 @@ category: Jekyll
 layout: post 
 permalink: about/
 ---
-![Section on Complexity and Network Studies Logo](/assets/cropped-aspa-scns-1.png "Section on Complexity and Network Studies Logo")
+## About the Editors
 
-# Section on Complexity and Network Studies
+### Graham Ambrose
 
-Within the broad aims and purposes of the American Society of Public Administration (ASPA), the Section on Complexity and Network Studies (SCNS) promotes the professional development of studies on complexity, systems, and networks in the public sector as it relates to both the scholarly and practical needs of the field. Embracing both theoretical and practical concerns, CNS addresses issues in empirical theory building and the knowledge base of the field as well as practical findings, which help meet challenges faced in public administration.
+**Assistant Professor of Public Administration**  
+School of Public and International Affairs  
+North Carolina State University
 
-## Links
+Graham Ambrose's research examines complex and collaborative governance, policy processes, institutional design, and the conceptualization and evaluation of governance arrangements.
 
-🌐  **Our Website:** [https://scnsaspa.wordpress.com/](https://scnsaspa.wordpress.com/)
+### Saba Siddiki
 
-🌐  **ASPA's Website:** [https://www.aspanet.org/ASPA/ASPA/Chapters-Sections/Section-Information-Pages/SCNS.aspx](https://www.aspanet.org/ASPA/ASPA/Chapters-Sections/Section-Information-Pages/SCNS.aspx)
+**Professor of Public Administration and International Affairs**  
+Maxwell School of Citizenship and Public Affairs  
+Syracuse University
+
+Saba Siddiki's research examines public policy and governance, with particular attention to institutional analysis, policy design, and collaborative governance.
+
+### Graham Ambrose
+
+**Assistant Professor of Public Administration**  
+School of Public and International Affairs  
+North Carolina State University
+
+Graham Ambrose's research examines complex and collaborative governance, policy processes, institutional design, and the conceptualization and evaluation of governance arrangements.
 
 ---
-[About Us]({{ "/about/"}}) © 2026 Section on Complexity and Network Studies. All rights reserved.
+[About Us]({{ "/about/"}}) © 2026 . All rights reserved.
 
 ---

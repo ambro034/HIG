@@ -196,6 +196,6 @@ The following resources originate primarily from disciplines outside Public Admi
 
 
 ---
-[About Us]({{ "/about/"}}) © 2026 Section on Complexity and Network Studies. All rights reserved.
+[About Us]({{ "/about/"}}) © 2026. All rights reserved.
 
 ---

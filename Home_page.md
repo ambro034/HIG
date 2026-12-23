@@ -96,6 +96,8 @@ The published handbook can be cited as follows:
 
 > Siddiki, S., & Ambrose, G. (Eds.). (2026). *Handbook on Inclusive Governance*. Edward Elgar Publishing.
 
+You can download the reference as [BibTeX]({{ '/assets/HIG.bib' | relative_url }}) or [RIS]({{ '/assets/HIG.ris' | relative_url }}).
+
 **Publication Information**
 
 | | |
@@ -111,13 +113,13 @@ When using supplementary materials from this website, please cite the relevant r
 
 The availability of supplementary materials on this website does not alter the copyright or permissions associated with the published handbook. Individual resources may be subject to separate terms of use.
 
-## Updates and Feedback
-
-Inclusive governance is an evolving area of scholarship and practice. This online companion is intended to provide a space for continued engagement with the topics and questions raised throughout the handbook.
-
-We welcome feedback regarding the supplementary materials, including suggestions for clarification, corrections, and additional resources.
-
-Feedback can be submitted through the [GitHub repository](https://github.com/ambro034/HIG).
+%## Updates and Feedback
+%
+%Inclusive governance is an evolving area of scholarship and practice. This online companion is intended to provide a space for continued engagement with the topics and questions raised throughout the handbook.
+%
+%We welcome feedback regarding the supplementary materials, including suggestions for clarification, corrections, and additional resources.
+%
+%Feedback can be submitted through the [GitHub repository](https://github.com/ambro034/HIG).
 
 ## About the Editors
 
@@ -149,5 +151,8 @@ We also thank the broader community of scholars, educators, and practitioners wh
 Edited by Saba Siddiki and Graham Ambrose, 2026.
 
 [Publisher](https://www.e-elgar.com/shop/usd/handbook-on-inclusive-governance-9781035340118.html) | [GitHub Repository](https://github.com/ambro034/HIG)
+
+---
+[About Us]({{ "/about/"}}) © 2026. All rights reserved.
 
 ---

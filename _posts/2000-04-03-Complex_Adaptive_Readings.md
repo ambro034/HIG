@@ -384,6 +384,6 @@ Previously submitted and catalogued resources addressing the general intellectua
 
 
 ---
-[About Us]({{ "/about/"}}) © 2026 Section on Complexity and Network Studies. All rights reserved.
+[About Us]({{ "/about/"}}) © 2026. All rights reserved.
 
 ---
