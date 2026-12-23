@@ -13,7 +13,7 @@ permalink: /
 
 Edward Elgar Publishing, 2026
 
-[![Handbook on Inclusive Governance]({{ '/assets/Handbook_Cover.png' | relative_url }})](https://www.e-elgar.com/shop/usd/handbook-on-inclusive-governance-9781035340118.html)
+[![Handbook on Inclusive Governance]({{ '/assets/Handbook_Cover.png' | relative_url }})](https://www.e-elgar.com/shop/usd/handbook-on-inclusive-governance-9781035340118.html){: style="float: right; width: 250px; margin: 0 0 20px 25px;"}
 
 ## Welcome
 
