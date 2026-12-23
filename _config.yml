@@ -1,15 +1,15 @@
 # Configurations
-title:            The Big Book of Complex Governance
-longtitle:        The Big Book of Complex Governance
+title:            The Handbook of Complex Governance Companion
+longtitle:        The Handbook of Complex Governance Companion
 author:           Graham Ambrose
 email:            gwambros@ncsu.edu
 description: >
-   The Big Book of Complex Governance built a Jekyll site with the GitBook style using: https://sighingnow.github.io
+   The Handbook of Complex Governance Companion built a Jekyll site with the GitBook style using: https://sighingnow.github.io
 
 version:          1.0
 gitbook_version:  3.2.3
 
-url:              'https://bigbookofcomplexgov.com' # 'https://ambro034.github.io/Big_Book_of_Complex_Governance/'
+url:              'https://ambro034.github.io/HIG/'
 baseurl:          ''
 rss:              RSS
 
