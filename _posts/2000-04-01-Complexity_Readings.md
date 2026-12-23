@@ -9,7 +9,6 @@ tag:
 ---
  
 ### Jill K. Clark, Aiden Irish, and Karen Bassarab 
-
 ---
 ### Topic
 
