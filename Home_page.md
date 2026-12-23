@@ -1,46 +1,153 @@
 ---
 layout: home
-title: The Big Book of Complex Governance 
+title: Handbook on Inclusive Governance
 hide_title: true
 permalink: /
 ---
-![Big Book of Complex Governance Logo](assets/Big_Book_Image_FINAL.png "Big Book of Complex Governance Logo")
-Welcome to the Big Book of Complex Governance 
 
-We’re excited to see that you share our enthusiasm for the Big Book of Complex Governance! To keep the momentum from ASPA going, we’d love to continue building this initiative together.
+# Handbook on Inclusive Governance
 
-## What is the Big Book of Complex Governance?
+## Online Companion
 
-> ##### **The Challenge**
+**Edited by Saba Siddiki and Graham Ambrose**
+
+Edward Elgar Publishing, 2026
+
+[![Handbook on Inclusive Governance]({{ '/assets/Handbook_Cover.png' | relative_url }})](https://www.e-elgar.com/shop/usd/handbook-on-inclusive-governance-9781035340118.html)
+
+## Welcome
+
+Welcome to the online companion to the *Handbook on Inclusive Governance*, edited by Saba Siddiki and Graham Ambrose and published by Edward Elgar Publishing.
+
+This website is designed to complement and extend the discussions presented in the published handbook, providing a space for supplementary resources that support the study, teaching, and practice of inclusive governance.
+
+The published handbook is available through [Edward Elgar Publishing](https://www.e-elgar.com/shop/usd/handbook-on-inclusive-governance-9781035340118.html).
+
+## About the Handbook
+
+Inclusion is a central consideration in contemporary governance. Yet, despite its prominence in both scholarship and practice, important questions remain regarding what inclusion means, how it is achieved, how it can be evaluated, and what implications it has for governance processes and outcomes.
+
+The *Handbook on Inclusive Governance* brings together scholars and practitioners to examine these questions from diverse theoretical, methodological, and practical perspectives.
+
+The handbook connects conceptual discussions of inclusive governance with empirical research and experiences from practice. In doing so, it considers the conditions that shape inclusion, the mechanisms through which inclusion is pursued, and the implications of inclusive governance across different institutional, political, and social contexts.
+
+The handbook is intended for scholars, students, educators, policymakers, and practitioners interested in understanding and advancing inclusive governance.
+
+## About the Online Companion
+
+This website serves as a supplementary resource to the published handbook. Its purpose is to extend the accessibility and practical utility of the ideas, approaches, and experiences presented throughout the volume.
+
+The online companion is intended to support:
+
+- **Research:** Resources that facilitate the conceptualization, operationalization, measurement, and evaluation of inclusive governance.
+
+- **Teaching:** Materials that support the integration of inclusive governance into undergraduate, graduate, and professional education.
+
+- **Practice:** Resources that help connect scholarly insights with the design, implementation, and evaluation of governance arrangements.
+
+- **Continued Learning:** Opportunities to explore emerging questions, additional readings, and developments in inclusive governance scholarship and practice.
+
+> ##### **A Companion to the Published Handbook**
 >
-> Research on complex governance can be difficult to navigate—resources are scattered, methods are complex, and theoretical approaches are diverse. Many of us end up working through similar challenges in isolation.
-{: .block-danger }
-
-> ##### **The Goal**
->
-> To create a shared, open-source repository of resources that helps both current and future scholars overcome these barriers more efficiently.
+> The materials on this website are intended to supplement, rather than replace, the published handbook. Readers are encouraged to engage with the relevant chapters alongside the supplementary materials provided here.
 {: .block-tip }
 
-## How can you get involved?
+## Organization of the Handbook
 
-We encourage everyone to contribute. At ASPA, we began mapping out potential “chapters” for this book that you see to the left. Now, we invite you to review, refine, and expand on those themes, topics, and resources.
+The handbook comprises 20 chapters organized around four substantive parts. Together, these parts examine the conceptual foundations, empirical applications, practical experiences, and future directions of inclusive governance.
 
-If you have resources or pain points you would like to submit, a form is avaliable on our [Submit a Resource](https://www.bigbookofcomplexgov.com/pages/submit_resource/) page.
+### Part I. Conceptualization and Measurement of Inclusive Governance
 
+*Chapters 2–5*
 
-## Your Responses from the Last Outreach
+This part examines the theoretical and conceptual foundations of inclusive governance, including how inclusion is understood across public affairs scholarship, its relationship to governance theory and democratic principles, and approaches to its measurement and evaluation.
 
-1. First, do you have any thoughts (for or against) regarding the chapters/themes that were identified at ASPA?
-   - **General Reception**: The identified chapters and themes are widely viewed as a strong and exciting foundation for the project.
-   - **Refinements and Additions**: While the current structure is well-received, it is noted that the themes can be further enhanced, specifically by incorporating case studies that illustrate foundational concepts to effectively bridge theory with real-world application.
+### Part II. Cases of Inclusive Governance
 
-2. Second, what themes are missing from the list? Furthermore, are there subcategories that should be further split underneath any of the identified themes? (Please add as many as you see fit with a brief discription/discussion for each)
-   - **Foundational Frameworks**: Organize foundational readings by intellectual disciplines (e.g., cybernetics, systems theory, relational sociology) to help scholars navigate theoretical variations, and include a dedicated section on the common paradigmatic assumptions shared across diverse network and governance conceptualizations.
-   - **Practice and Impact**: Incorporate a chapter on "working with practice" that highlights how research connects to human well-being, risk management, and decision-making, while addressing ethical considerations such as transparency, accountability, and the impact of data collection in sensitive contexts.
-   - **Methodological Expansion**: Expand the methods section to include Qualitative Comparative Analysis (QCA), Network Exposure Models, and specific discussions on simulations, while integrating case studies to illustrate practical applications.
-   - **Community Engagement**: Add a dedicated framework for evaluating governance initiatives to support adaptive management and foster community-engaged approaches that ensure research results provide meaningful value to practitioners.
+*Chapters 6–14*
+
+This part explores inclusive governance across a range of policy domains and institutional contexts. Cases examine participatory budgeting, energy planning, policing, food systems, sustainability transitions, artificial intelligence, and disaster recovery, among other topics.
+
+### Part III. Lessons from Practice
+
+*Chapters 15–18*
+
+This part draws on practical experiences to examine the opportunities, challenges, and trade-offs associated with advancing inclusion. Contributions consider environmental monitoring, climate adaptation, community partnerships, and public-sector leadership.
+
+### Part IV. Trends and Future Directions for Research
+
+*Chapters 19–20*
+
+This part identifies emerging opportunities for inclusive governance scholarship, considers the role of community-engaged research, and reflects on future directions for the field.
+
+For the complete table of contents and additional information about individual chapters, please visit the [handbook's publisher page](https://www.e-elgar.com/shop/usd/handbook-on-inclusive-governance-9781035340118.html).
+
+## Using the Online Companion
+
+Readers can navigate the online companion using the navigation menu on the left-hand side of the website.
+
+The supplementary materials are intended to accommodate different interests, backgrounds, and learning objectives. Readers may work through the materials sequentially or explore individual topics relevant to their research, teaching, or professional practice.
+
+Where applicable, supplementary materials will identify the corresponding chapter or section of the published handbook.
+
+## Citations and Use
+
+The published handbook can be cited as follows:
+
+> Siddiki, S., & Ambrose, G. (Eds.). (2026). *Handbook on Inclusive Governance*. Edward Elgar Publishing.
+
+**Publication Information**
+
+| | |
+| --- | --- |
+| Publisher | Edward Elgar Publishing |
+| Publication Year | 2026 |
+| Print ISBN | 978-1-03534-011-8 |
+| Electronic ISBN | 978-1-03534-012-5 |
+
+[Access the Handbook on Inclusive Governance](https://www.e-elgar.com/shop/usd/handbook-on-inclusive-governance-9781035340118.html)
+
+When using supplementary materials from this website, please cite the relevant resource and its contributor, where identified, alongside the published handbook as appropriate.
+
+The availability of supplementary materials on this website does not alter the copyright or permissions associated with the published handbook. Individual resources may be subject to separate terms of use.
+
+## Updates and Feedback
+
+Inclusive governance is an evolving area of scholarship and practice. This online companion is intended to provide a space for continued engagement with the topics and questions raised throughout the handbook.
+
+We welcome feedback regarding the supplementary materials, including suggestions for clarification, corrections, and additional resources.
+
+Feedback can be submitted through the [GitHub repository](https://github.com/ambro034/HIG).
+
+## About the Editors
+
+### Saba Siddiki
+
+**Professor of Public Administration and International Affairs**  
+Maxwell School of Citizenship and Public Affairs  
+Syracuse University
+
+Saba Siddiki's research examines public policy and governance, with particular attention to institutional analysis, policy design, and collaborative governance.
+
+### Graham Ambrose
+
+**Assistant Professor of Public Administration**  
+School of Public and International Affairs  
+North Carolina State University
+
+Graham Ambrose's research examines complex and collaborative governance, policy processes, institutional design, and the conceptualization and evaluation of governance arrangements.
+
+## Acknowledgments
+
+We extend our appreciation to the contributing authors of the *Handbook on Inclusive Governance* for sharing their insights, research, and experiences.
+
+We also thank the broader community of scholars, educators, and practitioners whose work continues to advance our understanding of inclusive governance.
 
 ---
-[About Us]({{ "/about/"}}) © 2026 Section on Complexity and Network Studies. All rights reserved.
+
+*Handbook on Inclusive Governance — Online Companion*  
+Edited by Saba Siddiki and Graham Ambrose, 2026.
+
+[Publisher](https://www.e-elgar.com/shop/usd/handbook-on-inclusive-governance-9781035340118.html) | [GitHub Repository](https://github.com/ambro034/HIG)
 
 ---
