@@ -11,12 +11,16 @@ tag:
 ### Jill K. Clark, Aiden Irish, and Karen Bassarab 
 
 ---
-## Topic
+### Topic
+
 This case study focuses on inclusive governance in food systems planning and policy.
 
-## Research Approach
+### Research Approach
+
 To learn about inclusive governance in food systems planning and policy, the authors explored the historical context. They also investigated five stories of local, participatory efforts to reform food systems in the United States.
-## Lessons for Practitioners
+
+### Lessons for Practitioners
+
 Based on their results, the authors offer these lessons for practitioners.
 #### Shake Things Up
 Inclusion requires making changes on an ongoing basis. Keep trying new things, and be creative and flexible. 
@@ -28,7 +32,8 @@ Use design methods that build relationships and trust. Hold small-group meetings
 Don’t make participants come to you. Instead, facilitate involvement by going out into the community and lowering barriers to participation. Likewise, honor participants’ cultural beliefs and practices.
 #### Balance Lived Experience with Power
 While it’s important to include participants who have experienced the relevant problems, it’s also critical to include participants with power and prestige. Doing so helps ensure the collaboration will be effective.
-## Questions for Reflection
+### Questions for Reflection
+
 The authors conclude with these questions for reflection.
 1. Think about the last meal you ate. What choices did you have in what you ate? Where did it come from? How was it grown and prepared? Who made these decisions and what drove them?
 2. How would you imagine the boundaries (e.g., physical, market-based, cultural) of a community-led food system?
